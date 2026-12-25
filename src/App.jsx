@@ -1,5 +1,5 @@
 import Projects from "./components/Projects";
-
+import About from "./components/About";
 function App() {
   return (
     <main className="min-h-screen bg-[#151515] text-white">
@@ -8,6 +8,7 @@ function App() {
       </h1>
 
       <Projects />
+      <About/>
     </main>
   );
 }
