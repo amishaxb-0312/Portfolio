@@ -11,15 +11,17 @@ function ProjectCard({ project, index }) {
       className="group overflow-hidden rounded-2xl border border-white/10 bg-[#1c1c1c] transition-all duration-300 hover:-translate-y-2 hover:border-pink-400/50"
     >
       {/* Preview */}
-      <div className="relative flex h-56 items-center justify-center overflow-hidden bg-gradient-to-br from-[#30202e] to-[#252525]">
-        <span className="text-sm tracking-[0.3em] text-gray-400">
-          {project.title}
-        </span>
+      <div className="relative h-56 overflow-hidden bg-[#252525]">
+  <img
+    src={project.image}
+    alt={`${project.title} preview`}
+    className="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+  />
 
-        <span className="absolute left-4 top-4 rounded-full bg-black/70 px-3 py-1 text-[10px] tracking-wider text-pink-300">
-          {project.category}
-        </span>
-      </div>
+  <span className="absolute left-4 top-4 rounded-full bg-black/70 px-3 py-1 text-[10px] tracking-wider text-pink-300">
+    {project.category}
+  </span>
+</div>
 
       {/* Details */}
       <div className="p-6">
