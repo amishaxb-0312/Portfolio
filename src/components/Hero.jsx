@@ -1,114 +1,113 @@
 
 import { motion } from "framer-motion";
 import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { ArrowUpRight, Download } from "lucide-react";
 
 function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-[90vh] items-center justify-center overflow-hidden bg-[#151515] px-6 py-20"
+      className="relative flex min-h-screen items-center overflow-hidden px-6 pb-20 pt-32 lg:px-12"
     >
       {/* Background glow */}
-      <div className="pointer-events-none absolute left-1/2 top-1/3 h-72 w-72 -translate-x-1/2 rounded-full bg-purple-600/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 top-20 h-96 w-96 rounded-full bg-purple-600/10 blur-[130px]" />
+      <div className="pointer-events-none absolute -left-40 bottom-0 h-96 w-96 rounded-full bg-pink-500/10 blur-[130px]" />
 
-      <div className="relative z-10 mx-auto max-w-4xl text-center">
+      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-16 lg:grid-cols-[1.3fr_0.7fr]">
 
-        {/* Profile Avatar */}
+        {/* Left Content */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.7 }}
-          className="mx-auto mb-8 h-36 w-36 rounded-full bg-gradient-to-br from-pink-400 to-purple-600 p-[4px] shadow-lg shadow-pink-500/20"
+          initial={{ opacity: 0, y: 35 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
         >
-          <div className="h-full w-full overflow-hidden rounded-full bg-[#202020]">
-            <img
-              src="/images/amisha-avatar.png"
-              alt="Amisha Singh"
-              className="h-full w-full rounded-full object-cover object-center"
-            />
+          <p className="mb-6 flex items-center gap-3 text-sm font-medium tracking-[0.2em] text-zinc-400 uppercase">
+            <span className="h-px w-8 bg-pink-500" />
+            Hello, I'm Amisha Singh
+          </p>
+
+          <h1 className="max-w-4xl text-5xl font-bold leading-[1.1] tracking-tight sm:text-6xl lg:text-7xl">
+            Turning Ideas
+            <br />
+            Into <span className="gradient-text">Digital Reality.</span>
+          </h1>
+
+          <p className="mt-8 max-w-xl text-base leading-8 text-zinc-400 sm:text-lg">
+            Computer Science Engineering student and aspiring Software
+            Developer with a passion for building modern web applications,
+            exploring data, and solving real-world problems.
+          </p>
+
+          <div className="mt-10 flex flex-wrap items-center gap-4">
+            <a
+              href="/Amisha_Resume.pdf"
+              download
+              className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-pink-500 to-purple-500 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-purple-500/20"
+            >
+              <Download size={17} />
+              Download Resume
+            </a>
+
+            <a
+              href="#contact"
+              className="inline-flex items-center gap-2 rounded-full border border-white/15 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-purple-400 hover:text-purple-300"
+            >
+              Let's Talk
+              <ArrowUpRight size={17} />
+            </a>
+          </div>
+
+          <div className="mt-12 flex items-center gap-5">
+            <span className="text-xs tracking-widest text-zinc-500 uppercase">
+              Connect with me
+            </span>
+
+            <a
+              href="https://github.com/amishaxb-0312"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="GitHub"
+              className="text-zinc-400 transition-colors hover:text-pink-400"
+            >
+              <FaGithub size={21} />
+            </a>
+
+            <a
+              href="www.linkedin.com/in/amisha-singh-1949042b4"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="LinkedIn"
+              className="text-zinc-400 transition-colors hover:text-purple-400"
+            >
+              <FaLinkedinIn size={21} />
+            </a>
           </div>
         </motion.div>
 
-        {/* Introduction */}
+        {/* Right Avatar */}
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.2 }}
+          initial={{ opacity: 0, scale: 0.85 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 1, delay: 0.2 }}
+          className="relative mx-auto w-full max-w-sm"
         >
-          <p className="mb-5 text-sm font-medium tracking-[0.35em] text-pink-400">
-            HELLO, I'M AMISHA SINGH
-          </p>
+          <div className="absolute inset-5 rounded-full bg-gradient-to-br from-pink-500/30 to-purple-600/30 blur-3xl" />
 
-          <h1 className="text-4xl font-extrabold leading-tight text-white sm:text-5xl md:text-7xl">
-            Turning Ideas Into{" "}
-            <span className="bg-gradient-to-r from-pink-400 to-purple-500 bg-clip-text text-transparent">
-              Digital Reality.
-            </span>
-          </h1>
+          <div className="relative aspect-square overflow-hidden rounded-full border border-white/10 bg-gradient-to-br from-pink-500/20 to-purple-500/20 p-2 shadow-2xl shadow-purple-500/10">
+            <img
+              src="/images/amisha-avatar.png"
+              alt="Amisha Singh"
+              className="h-full w-full rounded-full object-cover"
+            />
+          </div>
 
-          <p className="mx-auto mt-7 max-w-2xl text-base leading-8 text-gray-400 md:text-lg">
-            Computer Science Engineering student and aspiring Software
-            Developer passionate about building web applications,
-            exploring AI and transforming data into meaningful insights.
-          </p>
+          <div className="absolute -bottom-5 -left-5 rounded-2xl border border-white/10 bg-[#181818] px-5 py-4 shadow-xl">
+            <p className="text-xs text-zinc-500">Currently</p>
+            <p className="mt-1 text-sm font-semibold text-white">
+              Building & Learning ✨
+            </p>
+          </div>
         </motion.div>
-
-        {/* Action Buttons */}
-        <motion.div
-          initial={{ opacity: 0, y: 25 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, delay: 0.4 }}
-          className="mt-9 flex flex-wrap justify-center gap-4"
-        >
-          <a
-            href="/Amisha_Resume.pdf"
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-full bg-gradient-to-r from-pink-500 to-purple-600 px-8 py-4 text-sm font-semibold text-white transition hover:scale-105"
-          >
-            Download Resume ↗
-          </a>
-
-          <a
-            href="#contact"
-            className="rounded-full border border-white/20 px-8 py-4 text-sm font-semibold text-white transition hover:border-pink-400 hover:text-pink-400"
-          >
-            Contact Me
-          </a>
-        </motion.div>
-
-        {/* Social Links */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ duration: 0.7, delay: 0.6 }}
-          className="mt-10 flex justify-center gap-5"
-        >
-          <a
-            href="https://github.com/amishaxb-0312"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="GitHub"
-            className="rounded-full border border-white/10 p-4 text-gray-300 transition hover:border-pink-400 hover:text-pink-400"
-          >
-            <FaGithub size={20} />
-          </a>
-
-          <a
-            href="www.linkedin.com/in/amisha-singh-1949042b4"
-            target="_blank"
-            rel="noreferrer"
-            aria-label="LinkedIn"
-            className="rounded-full border border-white/10 p-4 text-gray-300 transition hover:border-pink-400 hover:text-pink-400"
-          >
-            <FaLinkedinIn size={20} />
-          </a>
-        </motion.div>
-
-        {/* Scroll Indicator */}
-        <p className="mt-12 text-xs tracking-widest text-gray-600">
-          SCROLL TO EXPLORE ↓
-        </p>
 
       </div>
     </section>

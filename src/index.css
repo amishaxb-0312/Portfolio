@@ -1,6 +1,22 @@
 
 @import "tailwindcss";
 
+:root {
+  font-family: Inter, sans-serif;
+  color: #ffffff;
+  background: #101010;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --background: #101010;
+  --surface: #181818;
+  --surface-hover: #202020;
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+  --accent-pink: #ec4899;
+  --accent-purple: #8b5cf6;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -9,23 +25,46 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
-  background: #151515;
-  color: #ffffff;
+  min-width: 320px;
+  background: var(--background);
+  color: var(--text-primary);
   font-family: Inter, Arial, sans-serif;
 }
 
 a {
   text-decoration: none;
+  color: inherit;
 }
 
 button {
   cursor: pointer;
+  font: inherit;
 }
 
 ::selection {
-  background: #d85b9e;
+  background: #a855f7;
   color: white;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #ec4899, #a855f7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.gradient-border {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(#181818, #181818) padding-box,
+    linear-gradient(120deg, #ec4899, #8b5cf6) border-box;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.3s;
 }

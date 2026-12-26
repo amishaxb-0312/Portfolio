@@ -1,98 +1,107 @@
 
 import { motion } from "framer-motion";
+import {
+  FaCode,
+  FaPython,
+  FaJava,
+  FaHtml5,
+  FaCss3Alt,
+  FaJs,
+  FaReact,
+  FaDatabase,
+  FaChartBar,
+  FaGitAlt,
+  FaGithub,
+  FaBrain,
+  FaWind,
+  FaFileExcel,
+} from "react-icons/fa";
 
-const skillCategories = [
-  {
-    title: "Programming Languages",
-    number: "01",
-    skills: ["C++", "Python", "JavaScript", "Java"],
-  },
-  {
-    title: "Frontend Development",
-    number: "02",
-    skills: ["HTML", "CSS", "React", "Tailwind CSS"],
-  },
-  {
-    title: "Data Structures & Algorithms",
-    number: "03",
-    skills: ["DSA", "Problem Solving", "OOP", "STL"],
-  },
-  {
-    title: "Data Analytics",
-    number: "04",
-    skills: ["SQL", "Excel", "Power BI", "Data Visualization"],
-  },
-  {
-    title: "AI & Tools",
-    number: "05",
-    skills: ["Machine Learning", "FastAPI", "Git", "GitHub"],
-  },
+const technologies = [
+  { name: "C++", icon: FaCode, color: "#659AD2" },
+  { name: "Python", icon: FaPython, color: "#3776AB" },
+  { name: "Java", icon: FaJava, color: "#ED8B00" },
+  { name: "HTML5", icon: FaHtml5, color: "#E34F26" },
+  { name: "CSS3", icon: FaCss3Alt, color: "#1572B6" },
+  { name: "JavaScript", icon: FaJs, color: "#F7DF1E" },
+  { name: "React", icon: FaReact, color: "#61DAFB" },
+  { name: "FastAPI", icon: FaWind, color: "#009688" },
+  { name: "SQL", icon: FaDatabase, color: "#4479A1" },
+  { name: "Power BI", icon: FaChartBar, color: "#F2C811" },
+  { name: "Excel", icon: FaFileExcel, color: "#217346" },
+  { name: "Machine Learning", icon: FaBrain, color: "#A855F7" },
+  { name: "Git", icon: FaGitAlt, color: "#F05032" },
+  { name: "GitHub", icon: FaGithub, color: "#FFFFFF" },
 ];
 
 function Skills() {
   return (
-    <section id="skills" className="bg-[#151515] px-6 py-28">
-      <div className="mx-auto max-w-6xl">
+    <section id="skills" className="px-6 py-24 lg:px-12">
+      <div className="mx-auto max-w-7xl">
 
         <motion.div
           initial={{ opacity: 0, y: 25 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-14"
+          className="mb-12"
         >
-          <p className="mb-3 text-sm font-semibold tracking-[0.3em] text-pink-400">
-            WHAT I KNOW
+          <p className="mb-4 text-xs font-semibold tracking-[0.25em] text-pink-400 uppercase">
+            My Expertise
           </p>
 
-          <div className="flex flex-wrap items-end justify-between gap-5">
-            <h2 className="text-4xl font-bold md:text-5xl">
-              My{" "}
-              <span className="bg-gradient-to-r from-pink-400 to-purple-500 bg-clip-text text-transparent">
-                Skills.
-              </span>
-            </h2>
+          <h2 className="text-4xl font-bold tracking-tight sm:text-5xl">
+            Tools I <span className="gradient-text">Work With.</span>
+          </h2>
 
-            <p className="max-w-sm text-sm leading-7 text-gray-400">
-              Technologies and tools I use to solve problems,
-              build applications and turn data into insights.
-            </p>
-          </div>
+          <p className="mt-5 max-w-xl text-base leading-7 text-zinc-400">
+            Technologies and tools I use to develop applications,
+            analyze data, and bring ideas to life.
+          </p>
         </motion.div>
 
-        <div className="grid gap-6 md:grid-cols-2">
-          {skillCategories.map((category, index) => (
-            <motion.div
-              key={category.number}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group rounded-2xl border border-white/10 bg-[#1c1c1c] p-7 transition duration-300 hover:-translate-y-1 hover:border-pink-400/40"
-            >
-              <div className="mb-6 flex items-center justify-between">
-                <h3 className="text-lg font-semibold text-white transition group-hover:text-pink-400">
-                  {category.title}
-                </h3>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5">
+          {technologies.map((tech, index) => {
+            const Icon = tech.icon;
 
-                <span className="text-sm font-medium text-gray-600">
-                  {category.number}
+            return (
+              <motion.div
+                key={tech.name}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.4, delay: index * 0.04 }}
+                whileHover={{ y: -6, scale: 1.02 }}
+                className="group flex items-center gap-4 rounded-xl border border-white/[0.07] bg-[#151515] px-4 py-5 transition-all duration-300 hover:border-purple-500/40 hover:bg-[#1b1b1b]"
+              >
+                <Icon
+                  size={27}
+                  style={{ color: tech.color }}
+                  className="shrink-0 transition-transform duration-300 group-hover:scale-110"
+                />
+
+                <span className="text-sm font-medium text-zinc-300 transition-colors group-hover:text-white">
+                  {tech.name}
                 </span>
-              </div>
-
-              <div className="flex flex-wrap gap-3">
-                {category.skills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-gray-300 transition duration-300 hover:border-pink-400/50 hover:bg-pink-500/10 hover:text-pink-300"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </motion.div>
-          ))}
+              </motion.div>
+            );
+          })}
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="mt-6 rounded-xl border border-pink-500/20 bg-gradient-to-r from-pink-500/[0.06] to-purple-500/[0.06] px-6 py-5"
+        >
+          <p className="text-sm text-zinc-300">
+            <span className="font-semibold text-pink-400">
+              Core Computer Science:
+            </span>{" "}
+            Data Structures & Algorithms, OOP, Problem Solving,
+            DBMS and Computer Networks.
+          </p>
+        </motion.div>
 
       </div>
     </section>
