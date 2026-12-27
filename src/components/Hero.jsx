@@ -1,0 +1,77 @@
+
+import { ArrowRight, Download } from 'lucide-react'
+
+function Hero() {
+  return (
+    <section className="hero" id="home">
+
+      {/* LEFT CONTENT */}
+      <div className="hero-content">
+
+        <p className="hero-intro">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>
+          Hi, I'm <span>Amisha Singh</span>
+        </h1>
+
+        <h2>
+          Frontend Developer | Ex-Data Analyst Intern
+        </h2>
+
+        <p className="hero-description">
+          I build responsive and interactive web experiences
+          while combining my frontend development skills with
+          a strong foundation in data analytics and problem-solving.
+        </p>
+
+        {/* BUTTONS */}
+        <div className="hero-buttons">
+
+          <a href="#contact" className="hero-btn-primary">
+            Contact Me
+            <ArrowRight size={18} />
+          </a>
+
+          <a href="#" className="hero-btn-outline">
+            <Download size={18} />
+            Download CV
+          </a>
+
+        </div>
+
+        {/* STATISTICS */}
+        <div className="hero-stats">
+
+          <div className="stat">
+            <h3>3+</h3>
+            <p>Projects Completed</p>
+          </div>
+
+          <div className="stat">
+            <h3>8+</h3>
+            <p>Technologies</p>
+          </div>
+
+          <div className="stat">
+            <h3>3</h3>
+            <p>Months Experience</p>
+          </div>
+
+        </div>
+
+      </div>
+
+      {/* RIGHT IMAGE PLACEHOLDER */}
+      <div className="hero-visual">
+        <div className="hero-image-shape">
+          <div className="image-placeholder">
+            Photo Coming Soon
+          </div>
+        </div>
+      </div>
+
+    </section>
+  )
+}
+
+export default Hero
