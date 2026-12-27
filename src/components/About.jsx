@@ -1,0 +1,49 @@
+
+import { ArrowRight } from 'lucide-react'
+
+function About() {
+  return (
+    <section className="about-section" id="about">
+
+      <div className="about-image">
+        <div className="about-image-placeholder">
+          Image Coming Soon
+        </div>
+      </div>
+
+      <div className="about-content">
+
+        <p className="about-label">ABOUT ME</p>
+
+        <h2>
+          Get to Know <span>Me Better</span>
+        </h2>
+
+        <h3>
+          Frontend Developer | Ex-Data Analyst Intern
+        </h3>
+
+        <p>
+          I'm a Computer Science and Engineering student
+          passionate about building responsive web experiences
+          and solving real-world problems through technology.
+        </p>
+
+        <p>
+          With experience in frontend development and data
+          analytics, I enjoy combining creativity, technical
+          skills and analytical thinking to build meaningful
+          digital solutions.
+        </p>
+
+        <a href="#contact" className="about-button">
+          Let's Talk <ArrowRight size={17} />
+        </a>
+
+      </div>
+
+    </section>
+  )
+}
+
+export default About
