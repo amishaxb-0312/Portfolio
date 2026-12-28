@@ -22,13 +22,16 @@ function About() {
         </h2>
 
         <h3>
-          Frontend Developer | Ex-Data Analyst Intern
+          Web Developer | Ex-Data Analyst Intern
         </h3>
 
         <p>
-          I'm a Computer Science and Engineering student
+          I'm a Final year Computer Science and Engineering student
           passionate about building responsive web experiences
-          and solving real-world problems through technology.
+          and solving real-world problems through technology. I have 
+          skills in web development and data analysis, including knowledge about
+          AI and machine learning algorithms. I am passionate about coding and have solved 300+
+          questions on leetcode.
         </p>
 
         <p>

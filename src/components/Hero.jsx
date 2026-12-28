@@ -9,21 +9,22 @@ function Hero() {
       {/* LEFT CONTENT */}
       <div className="hero-content">
 
-        <p className="hero-intro">WELCOME TO MY PORTFOLIO</p>
+        <p className="hero-intro"></p>
 
         <h1>
           Hi, I'm <span>Amisha Singh</span>
         </h1>
 
-        <h2>
-          Frontend Developer | Ex-Data Analyst Intern
-        </h2>
-
-        <p className="hero-description">
-          I build responsive and interactive web experiences
+        <h2><i>
+          Web Developer | Ex-Data Analyst Intern
+        </i></h2>
+        <p className="hero-description"><i>
+          I build responsive and interactive web applications
           while combining my frontend development skills with
           a strong foundation in data analytics and problem-solving.
-        </p>
+          I have worked on real projects, combining both web development
+          and analytical skills.
+        </i></p>
 
         {/* BUTTONS */}
         <div className="hero-buttons">

@@ -4,7 +4,7 @@ function Footer() {
     <footer className="footer">
       <div className="footer-content">
         <a href="#home" className="footer-logo">
-          AMISHA<span>.</span>
+          AMISHA<span></span>
         </a>
 
         <div className="footer-links">

@@ -12,7 +12,7 @@ function Skills() {
     {
       icon: Code2,
       title: 'Programming',
-      skills: ['C++', 'Python', 'Java', 'JavaScript']
+      skills: ['C','C++', 'Python', 'Java', 'JavaScript']
     },
     {
       icon: Globe,

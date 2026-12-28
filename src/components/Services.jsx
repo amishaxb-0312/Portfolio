@@ -46,8 +46,7 @@ function Services() {
     <section className="services-section" id="services">
 
       <div className="section-heading">
-        <p>WHAT I DO</p>
-        <h2>My <span>Services</span></h2>
+        <h2>What <span>I Know</span></h2>
       </div>
 
       <div className="services-grid">

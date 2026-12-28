@@ -42,7 +42,6 @@ function Projects() {
   return (
     <section className="projects-section" id="projects">
       <div className="section-heading">
-        <p>MY RECENT WORK</p>
         <h2>Featured <span>Projects</span></h2>
       </div>
 

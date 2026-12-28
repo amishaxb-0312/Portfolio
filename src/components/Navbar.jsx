@@ -1,12 +1,9 @@
 
-import React from 'react'
-
 function Navbar() {
   return (
     <nav className="navbar">
-
       <div className="logo">
-        AMISHA<span>.</span>
+        AMISHA<span></span>
       </div>
 
       <div className="nav-links">
@@ -21,7 +18,6 @@ function Navbar() {
       <a href="#contact" className="nav-button">
         Let's Talk
       </a>
-
     </nav>
   )
 }

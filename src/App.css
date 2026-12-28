@@ -919,3 +919,16 @@
   border-radius: inherit;
   display: block;
 }
+
+.portfolio {
+  min-height: 100vh;
+  background: linear-gradient(
+    125deg,
+    #101323 0%,
+    #24194A 28%,
+    #173C70 58%,
+    #302052 82%,
+    #101323 100%
+  );
+  color: white;
+}
