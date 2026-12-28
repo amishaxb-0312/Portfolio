@@ -1,14 +1,16 @@
 
 import { ArrowRight } from 'lucide-react'
-
+import profileImage from '../assets/amisha.jpg'
 function About() {
   return (
     <section className="about-section" id="about">
 
       <div className="about-image">
-        <div className="about-image-placeholder">
-          Image Coming Soon
-        </div>
+        <img
+  src={profileImage}
+  alt="Amisha Singh"
+  className="about-profile-photo"
+/>
       </div>
 
       <div className="about-content">

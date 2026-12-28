@@ -1,6 +1,6 @@
 
 import { ArrowRight, Download } from 'lucide-react'
-
+import profileImage from '../assets/amisha.jpg'
 function Hero() {
   return (
     <section className="hero" id="home">
@@ -64,9 +64,11 @@ function Hero() {
       {/* RIGHT IMAGE PLACEHOLDER */}
       <div className="hero-visual">
         <div className="hero-image-shape">
-          <div className="image-placeholder">
-            Photo Coming Soon
-          </div>
+          <img
+  src={profileImage}
+  alt="Amisha Singh"
+  className="profile-photo"
+/>
         </div>
       </div>
 

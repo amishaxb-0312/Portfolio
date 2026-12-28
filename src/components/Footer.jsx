@@ -25,7 +25,7 @@ function Footer() {
           </a>
 
           <a
-            href="https://www.linkedin.com/"
+            href="www.linkedin.com/in/amisha-singh-1949042b4"
             target="_blank"
             rel="noreferrer"
           >
