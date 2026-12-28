@@ -1,6 +1,7 @@
 
 import { ArrowRight, Download } from 'lucide-react'
 import profileImage from '../assets/amisha.jpg'
+import resume from '../assets/Amisha_Resume.pdf'
 function Hero() {
   return (
     <section className="hero" id="home">
@@ -32,10 +33,14 @@ function Hero() {
             <ArrowRight size={18} />
           </a>
 
-          <a href="#" className="hero-btn-outline">
-            <Download size={18} />
-            Download CV
-          </a>
+          <a
+  href={resume}
+  download="Amisha_Singh_Resume.pdf"
+  className="hero-btn-outline"
+>
+  <Download size={18} />
+  Download CV
+</a>
 
         </div>
 
