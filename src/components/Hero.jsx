@@ -1,7 +1,7 @@
 
 import { ArrowRight, Download } from 'lucide-react'
 import profileImage from '../assets/amisha.jpg'
-import resume from '../assets/Amisha_Resume.pdf'
+import resume from '../assets/Amisha_resume.pdf'
 function Hero() {
   return (
     <section className="hero" id="home">
