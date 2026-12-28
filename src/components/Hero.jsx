@@ -40,7 +40,7 @@ function Hero() {
   className="hero-btn-outline"
 >
   <Download size={18} />
-  Download CV
+  Download Resume
 </a>
 
         </div>
